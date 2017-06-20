@@ -32,7 +32,7 @@ tail -f /var/log/filebeat/filebeat
 #/var/log/maillog or /var/log/mail.log  
 #var/log/httpd/ or web server log  
 #var/log/mysqld.log or /var/log/mysql.log  
-# BEST/var/log/*.log  
+#**BEST/**var/log/*.log  
 
 #Request Certificate Download from SecOps (in our Google Drive) for the cert below  
 #Beats config to communicate with Logstash below:  
